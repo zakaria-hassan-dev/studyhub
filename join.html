@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0"
+    />
+    <title>Join Us | StudyHub</title>
+  </head>
+  <body>
+    <header>
+      <a href="index.html"><b>StudyHub</b></a>
+      <p>Learn Together. Grow Together.</p>
+      <nav>
+        <ul>
+          <li><a href="index.html">Home </a></li>
+          <li><a href="programs.html">Programs</a></li>
+          <li><a href="schedule.html">Schedule</a></li>
+          <li><a href="join.html">Join Us</a></li>
+        </ul>
+      </nav>
+    </header>
+    <hr />
+    <main>
+      <div>
+        <h1>Join StudyHub</h1>
+        <p>
+          Interested in learning with us? Complete the form below to practice
+          the registration process. Please provide accurate information and
+          choose the program that best matches your learning goals.
+        </p>
+        <p>
+          <strong>Demo Notice:</strong>
+          This form is for practice only. No real application will be saved or
+          processed.
+        </p>
+      </div>
+      <form method="post">
+        <div>
+          <label for="name">Full Name</label>
+          <input
+            type="text"
+            placeholder="Enter your full name"
+            id="name"
+            name="fullname"
+            required
+          />
+        </div>
+        <div>
+          <label for="email">Email Address</label>
+          <input
+            type="email"
+            name="email"
+            id="email"
+            placeholder="e.g. student@example.com"
+            required
+          />
+        </div>
+        <div>
+          <label for="program">Preferred Program</label>
+          <select
+            name="preferredProgram"
+            required
+            id="program"
+          >
+            <option
+              value=""
+              disabled
+              selected
+            >
+              Choose a program
+            </option>
+            <option value="html">HTML Foundations</option>
+            <option value="exam">Exam Preparation</option>
+            <option value="study">Study Skills</option>
+          </select>
+        </div>
+        <div>
+          <label for="hours">Available Hours Per Week</label>
+          <input
+            type="number"
+            id="hours"
+            name="availableHours"
+            placeholder="e.g. 4"
+            required
+            min="1"
+            max="20"
+            step="1"
+          />
+        </div>
+        <div>
+          <label for="date">Preferred Start Date</label>
+          <input
+            id="date"
+            type="date"
+            name="startDate"
+          />
+        </div>
+        <div>
+          <button type="submit">Submit Application</button>
+
+          <button type="reset">Reset Form</button>
+        </div>
+      </form>
+      <section>
+        <h2>Before You Apply</h2>
+        <p>
+          Make sure you have reviewed our learning programs and weekly schedule
+          before completing the form.
+        </p>
+
+        <p><a href="programs.html">View Programs</a></p>
+        <p><a href="schedule.html">Check Schedule</a></p>
+      </section>
+    </main>
+    <hr />
+    <footer>
+      <p>&copy; 2026 StudyHub. Educational demo website.</p>
+      <ul>
+        <li><a href="programs.html">Programs</a></li>
+        <li><a href="join.html">Join Us</a></li>
+      </ul>
+    </footer>
+  </body>
+</html>
