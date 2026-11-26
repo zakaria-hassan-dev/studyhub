@@ -3,11 +3,11 @@
   <h1>StudyHub</h1>
   <h3>Learn Together. Grow Together.</h3>
   <p>A multi-page educational website for a student learning club.</p>
-  <p>
-    <img src="https://img.shields.io/badge/Built_with-HTML5-E34F26?style=flat-square&amp;logo=html5&amp;logoColor=white" alt="Built with HTML5">
-    <img src="https://img.shields.io/badge/Edition-01-2563EB?style=flat-square" alt="Edition 01">
-    <img src="https://img.shields.io/badge/HTML_Foundation-Complete-15803D?style=flat-square" alt="HTML foundation complete">
-  </p>
+ <p>
+  <a href="https://zakaria-hassan-dev.github.io/studyhub/">
+    <img src="https://img.shields.io/badge/LIVE_DEMO-Visit_StudyHub-2563EB?style=for-the-badge&logo=github&logoColor=white" alt="Visit StudyHub">
+  </a>
+</p>
   <p><a href="#about">About</a> &nbsp;·&nbsp; <a href="#website-pages">Website Pages</a> &nbsp;·&nbsp; <a href="#learning-programs">Programs</a> &nbsp;·&nbsp; <a href="#getting-started">Getting Started</a> &nbsp;·&nbsp; <a href="#development-roadmap">Roadmap</a></p>
   <img src="images/study-group.jpg" alt="Five students studying together in a library using books, notebooks, and a laptop" width="760">
   <p><sub>MOGADISHU, SOMALIA &nbsp; / &nbsp; EDUCATIONAL PROJECT</sub></p>
